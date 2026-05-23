@@ -1,0 +1,12 @@
+{
+  "name": "flightdeck",
+  "version": "1.0.0",
+  "description": "FlightDeck — an open-source canvas command deck for your Claude Code fleet. Plug in your ~/.claude and see every session, agent, routine, skill, repo and memory on one live, customizable canvas. Zero dependencies, local-first.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": { "flightdeck": "server.js" },
+  "scripts": { "start": "node server.js", "demo": "DEMO=1 node server.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["claude", "claude-code", "agents", "dashboard", "canvas", "local-first", "cli", "fleet"],
+  "repository": { "type": "git", "url": "https://github.com/sboghossian/flightdeck" }
+}
